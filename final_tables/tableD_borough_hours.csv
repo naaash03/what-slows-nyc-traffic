@@ -1,0 +1,12 @@
+mode,area,slowest hour,min/mile at slowest,min/mile at 4am,slowest / 4am,trips 3pm,trips 9pm,min/mile 3pm,min/mile 9pm,3pm vs 9pm
+MTA bus,Manhattan,15,11.73,5.53,2.12,,,,,
+MTA bus,Brooklyn,15,10.0,5.82,1.72,,,,,
+MTA bus,Queens,15,8.17,5.38,1.52,,,,,
+MTA bus,Bronx,15,9.64,6.15,1.57,,,,,
+MTA bus,Staten Island,14,5.41,3.68,1.47,,,,,
+Uber/Lyft,"Manhattan, in zone",17,5.68,2.31,2.46,7289.0,11555.0,5.3,3.68,+44%
+Uber/Lyft,"Manhattan, outside zone",16,5.21,2.26,2.3,4128.0,3849.0,5.04,3.47,+45%
+Uber/Lyft,Brooklyn,16,5.88,2.62,2.25,8073.0,8368.0,5.72,4.26,+34%
+Uber/Lyft,Queens,16,4.78,2.59,1.84,5700.0,4642.0,4.74,3.37,+41%
+Uber/Lyft,Bronx,16,5.06,2.4,2.11,4405.0,3419.0,4.98,3.39,+47%
+Uber/Lyft,Staten Island,15,3.65,2.1,1.74,636.0,358.0,3.65,2.81,+30%

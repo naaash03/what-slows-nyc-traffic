@@ -1,0 +1,5 @@
+volume measure,R-squared,summer,summer p,awnd,awnd p
+Yellow volume (as in Eqn. 4),0.845,0.196,0.0029,0.0028,0.6103
+Uber/Lyft volume,0.776,-0.133,0.0068,0.0004,0.958
+Yellow + Uber/Lyft volume,0.815,-0.054,0.2601,-0.0012,0.8561
+Both separately,0.868,0.139,0.0191,-0.0009,0.8702

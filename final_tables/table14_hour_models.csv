@@ -1,0 +1,11 @@
+,model,n,R-squared,3pm vs 4am (min/mile),3pm vs 9pm (min/mile)
+yellow,H: hour only,22464,0.809,3.396,1.674
+yellow,V: volume only,22464,0.68,,
+yellow,VC: volume + controls,22464,0.819,,
+yellow,HV: hour + volume,22464,0.885,0.695,1.728
+yellow,HVC: hour + volume + controls,22464,0.892,0.706,1.758
+yellow + Uber/Lyft,H: hour only,8064,0.884,2.693,1.535
+yellow + Uber/Lyft,V: volume only,8064,0.651,,
+yellow + Uber/Lyft,VC: volume + controls,8064,0.823,,
+yellow + Uber/Lyft,HV: hour + volume,8064,0.931,1.467,1.654
+yellow + Uber/Lyft,HVC: hour + volume + controls,8064,0.937,1.523,1.332

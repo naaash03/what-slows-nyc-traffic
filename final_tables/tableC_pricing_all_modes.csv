@@ -1,0 +1,9 @@
+,mode,comparison,A minus B,A minus C
+0,MTA bus,2023 to 2024 (placebo),-0.094,-0.048
+1,MTA bus,2024 to 2025 (pricing),0.033,0.132
+2,MTA bus,2025 to 2026,-0.192,-0.034
+3,Uber/Lyft,2024 to 2025 (pricing),0.408,0.553
+4,Yellow taxi,2023 to 2024 (placebo),-0.211,0.125
+5,Yellow taxi,2023 to 2025 (skips 2024),-0.141,-0.168
+6,Yellow taxi,2024 to 2025 (pricing),0.061,-0.329
+7,Yellow taxi,2025 to 2026,-0.223,-0.078

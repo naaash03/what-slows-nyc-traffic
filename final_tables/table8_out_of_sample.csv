@@ -1,0 +1,4 @@
+model,"R-squared, 2023-2025 (fit)","R-squared, 2026 (out of sample)",RMSE 2026,MAE 2026,bias 2026
+"Volume, weather, calendar (Eqn. 4 without year dummies)",0.768,0.592,0.447,0.342,0.222
+Earlier draft (cpz + linear trend),0.829,0.529,0.48,0.369,0.283
+Naive: day-of-week average,,0.43,0.528,0.408,0.23

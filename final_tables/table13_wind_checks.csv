@@ -1,0 +1,6 @@
+spec,days,awnd,p,1 SD of wind (min/mile)
+"Eqn. 4, all days",1355,-0.0118,0.0405,-0.028
+Drop windiest 1% (awnd > 11.7 mph),1341,-0.0115,0.0388,-0.027
+Drop days with rain >= 0.25 in or any snow,1136,-0.0127,0.0555,-0.03
+No temperature in model,1355,-0.0218,0.0,-0.051
+"Jan-Aug 2024-25, yellow + Uber/Lyft volume",487,-0.0012,0.8561,-0.003

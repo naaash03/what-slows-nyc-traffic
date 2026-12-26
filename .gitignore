@@ -1,0 +1,16 @@
+# raw and cleaned data (about 26 GB, download it with the scripts)
+data/*.csv
+!data/stop_lookup_dsny.csv
+data/*.part
+data/download_log.txt
+data/taxi_raw/
+data/clean/*/
+*.parquet
+
+# python and system files
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
+Thumbs.db

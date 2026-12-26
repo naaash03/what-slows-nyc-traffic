@@ -1,0 +1,1176 @@
+{
+  "started": "2026-11-11T14:32:36",
+  "duckdb_version": "2.0.0",
+  "downloads": {
+    "taxi_zone_lookup.csv": {
+      "status": "downloaded",
+      "bytes": 12331,
+      "seconds": 1.3
+    },
+    "taxi_zones.zip": {
+      "status": "downloaded",
+      "bytes": 1022574,
+      "seconds": 1.5
+    },
+    "yellow_tripdata_2023-01.parquet": {
+      "status": "already on disk",
+      "bytes": 47673370
+    },
+    "yellow_tripdata_2023-02.parquet": {
+      "status": "downloaded",
+      "bytes": 47748012,
+      "seconds": 4.8
+    },
+    "yellow_tripdata_2023-03.parquet": {
+      "status": "downloaded",
+      "bytes": 56127762,
+      "seconds": 17.4
+    },
+    "yellow_tripdata_2023-04.parquet": {
+      "status": "downloaded",
+      "bytes": 54222699,
+      "seconds": 23.0
+    },
+    "yellow_tripdata_2023-05.parquet": {
+      "status": "downloaded",
+      "bytes": 58654627,
+      "seconds": 25.7
+    },
+    "yellow_tripdata_2023-06.parquet": {
+      "status": "downloaded",
+      "bytes": 54999465,
+      "seconds": 6.5
+    },
+    "yellow_tripdata_2023-07.parquet": {
+      "status": "downloaded",
+      "bytes": 48361828,
+      "seconds": 7.3
+    },
+    "yellow_tripdata_2023-08.parquet": {
+      "status": "downloaded",
+      "bytes": 48152353,
+      "seconds": 6.6
+    },
+    "yellow_tripdata_2023-09.parquet": {
+      "status": "downloaded",
+      "bytes": 47895515,
+      "seconds": 15.2
+    },
+    "yellow_tripdata_2023-10.parquet": {
+      "status": "downloaded",
+      "bytes": 59009059,
+      "seconds": 11.6
+    },
+    "yellow_tripdata_2023-11.parquet": {
+      "status": "downloaded",
+      "bytes": 56094653,
+      "seconds": 15.9
+    },
+    "yellow_tripdata_2023-12.parquet": {
+      "status": "downloaded",
+      "bytes": 56804275,
+      "seconds": 39.5
+    },
+    "yellow_tripdata_2024-01.parquet": {
+      "status": "downloaded",
+      "bytes": 49961641,
+      "seconds": 10.2
+    },
+    "yellow_tripdata_2024-02.parquet": {
+      "status": "downloaded",
+      "bytes": 50349284,
+      "seconds": 7.0
+    },
+    "yellow_tripdata_2024-03.parquet": {
+      "status": "downloaded",
+      "bytes": 60078280,
+      "seconds": 7.4
+    },
+    "yellow_tripdata_2024-04.parquet": {
+      "status": "downloaded",
+      "bytes": 59133625,
+      "seconds": 18.7
+    },
+    "yellow_tripdata_2024-05.parquet": {
+      "status": "downloaded",
+      "bytes": 62553128,
+      "seconds": 34.5
+    },
+    "yellow_tripdata_2024-06.parquet": {
+      "status": "downloaded",
+      "bytes": 59859922,
+      "seconds": 8.7
+    },
+    "yellow_tripdata_2024-07.parquet": {
+      "status": "downloaded",
+      "bytes": 52299432,
+      "seconds": 9.1
+    },
+    "yellow_tripdata_2024-08.parquet": {
+      "status": "downloaded",
+      "bytes": 51067350,
+      "seconds": 9.6
+    },
+    "yellow_tripdata_2024-09.parquet": {
+      "status": "downloaded",
+      "bytes": 61170186,
+      "seconds": 10.2
+    },
+    "yellow_tripdata_2024-10.parquet": {
+      "status": "downloaded",
+      "bytes": 64346071,
+      "seconds": 27.4
+    },
+    "yellow_tripdata_2024-11.parquet": {
+      "status": "downloaded",
+      "bytes": 60658709,
+      "seconds": 13.9
+    },
+    "yellow_tripdata_2024-12.parquet": {
+      "status": "downloaded",
+      "bytes": 61524085,
+      "seconds": 17.0
+    },
+    "yellow_tripdata_2025-01.parquet": {
+      "status": "downloaded",
+      "bytes": 59158238,
+      "seconds": 11.9
+    },
+    "yellow_tripdata_2025-02.parquet": {
+      "status": "downloaded",
+      "bytes": 60343086,
+      "seconds": 15.1
+    },
+    "yellow_tripdata_2025-03.parquet": {
+      "status": "downloaded",
+      "bytes": 69964745,
+      "seconds": 17.6
+    },
+    "yellow_tripdata_2025-04.parquet": {
+      "status": "downloaded",
+      "bytes": 67352824,
+      "seconds": 10.6
+    },
+    "yellow_tripdata_2025-05.parquet": {
+      "status": "downloaded",
+      "bytes": 77837865,
+      "seconds": 32.1
+    },
+    "yellow_tripdata_2025-06.parquet": {
+      "status": "downloaded",
+      "bytes": 73542954,
+      "seconds": 12.8
+    },
+    "yellow_tripdata_2025-07.parquet": {
+      "status": "downloaded",
+      "bytes": 66943728,
+      "seconds": 18.5
+    },
+    "yellow_tripdata_2025-08.parquet": {
+      "status": "downloaded",
+      "bytes": 62293743,
+      "seconds": 20.4
+    },
+    "yellow_tripdata_2025-09.parquet": {
+      "status": "downloaded",
+      "bytes": 72432945,
+      "seconds": 17.1
+    },
+    "yellow_tripdata_2025-10.parquet": {
+      "status": "downloaded",
+      "bytes": 75267589,
+      "seconds": 44.1
+    },
+    "yellow_tripdata_2025-11.parquet": {
+      "status": "downloaded",
+      "bytes": 71134255,
+      "seconds": 17.9
+    },
+    "yellow_tripdata_2025-12.parquet": {
+      "status": "downloaded",
+      "bytes": 73701327,
+      "seconds": 12.8
+    },
+    "yellow_tripdata_2026-01.parquet": {
+      "status": "downloaded",
+      "bytes": 64165080,
+      "seconds": 15.2
+    },
+    "yellow_tripdata_2026-02.parquet": {
+      "status": "downloaded",
+      "bytes": 58683353,
+      "seconds": 16.8
+    },
+    "yellow_tripdata_2026-03.parquet": {
+      "status": "downloaded",
+      "bytes": 67891249,
+      "seconds": 11.1
+    },
+    "yellow_tripdata_2026-04.parquet": {
+      "status": "downloaded",
+      "bytes": 64818115,
+      "seconds": 13.4
+    },
+    "yellow_tripdata_2026-05.parquet": {
+      "status": "downloaded",
+      "bytes": 69699174,
+      "seconds": 14.6
+    },
+    "yellow_tripdata_2026-06.parquet": {
+      "status": "downloaded",
+      "bytes": 65465637,
+      "seconds": 21.8
+    },
+    "yellow_tripdata_2026-07.parquet": {
+      "status": "downloaded",
+      "bytes": 61685033,
+      "seconds": 11.7
+    },
+    "yellow_tripdata_2026-08.parquet": {
+      "status": "downloaded",
+      "bytes": 59043961,
+      "seconds": 15.9
+    },
+    "yellow_tripdata_2026-09.parquet": {
+      "status": "downloaded",
+      "bytes": 67374896,
+      "seconds": 13.8
+    },
+    "yellow_tripdata_2026-10.parquet": {
+      "status": "not published",
+      "http": 403
+    },
+    "yellow_tripdata_2026-11.parquet": {
+      "status": "not published",
+      "http": 403
+    },
+    "fhvhv_tripdata_2024-01.parquet": {
+      "status": "downloaded",
+      "bytes": 472757547,
+      "seconds": 137.2
+    },
+    "fhvhv_tripdata_2024-02.parquet": {
+      "status": "downloaded",
+      "bytes": 462475428,
+      "seconds": 57.9
+    },
+    "fhvhv_tripdata_2024-03.parquet": {
+      "status": "downloaded",
+      "bytes": 507940560,
+      "seconds": 99.0
+    },
+    "fhvhv_tripdata_2024-04.parquet": {
+      "status": "downloaded",
+      "bytes": 476115643,
+      "seconds": 225.8
+    },
+    "fhvhv_tripdata_2024-05.parquet": {
+      "status": "downloaded",
+      "bytes": 498575918,
+      "seconds": 127.9
+    },
+    "fhvhv_tripdata_2024-06.parquet": {
+      "status": "downloaded",
+      "bytes": 484417715,
+      "seconds": 122.2
+    },
+    "fhvhv_tripdata_2024-07.parquet": {
+      "status": "downloaded",
+      "bytes": 468437522,
+      "seconds": 89.5
+    },
+    "fhvhv_tripdata_2024-08.parquet": {
+      "status": "downloaded",
+      "bytes": 465991646,
+      "seconds": 161.5
+    },
+    "fhvhv_tripdata_2025-01.parquet": {
+      "status": "downloaded",
+      "bytes": 491076642,
+      "seconds": 60.6
+    },
+    "fhvhv_tripdata_2025-02.parquet": {
+      "status": "downloaded",
+      "bytes": 461632254,
+      "seconds": 158.0
+    },
+    "fhvhv_tripdata_2025-03.parquet": {
+      "status": "downloaded",
+      "bytes": 501783767,
+      "seconds": 160.9
+    },
+    "fhvhv_tripdata_2025-04.parquet": {
+      "status": "downloaded",
+      "bytes": 487219586,
+      "seconds": 95.3
+    },
+    "fhvhv_tripdata_2025-05.parquet": {
+      "status": "downloaded",
+      "bytes": 517386544,
+      "seconds": 164.1
+    },
+    "fhvhv_tripdata_2025-06.parquet": {
+      "status": "downloaded",
+      "bytes": 490819474,
+      "seconds": 95.3
+    },
+    "fhvhv_tripdata_2025-07.parquet": {
+      "status": "downloaded",
+      "bytes": 487222980,
+      "seconds": 116.2
+    },
+    "fhvhv_tripdata_2025-08.parquet": {
+      "status": "downloaded",
+      "bytes": 479574607,
+      "seconds": 83.7
+    }
+  },
+  "files": {
+    "fhvhv_tripdata_2024-01.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 1,
+      "raw_rows": 19663930,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2431,
+      "removed_T3_miles_not_0.1_to_50": 27163,
+      "removed_T4_mph_not_1_to_60": 931,
+      "kept_rows": 19633405,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-02.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 2,
+      "raw_rows": 19359148,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2243,
+      "removed_T3_miles_not_0.1_to_50": 25671,
+      "removed_T4_mph_not_1_to_60": 975,
+      "kept_rows": 19330259,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-03.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 3,
+      "raw_rows": 21280788,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2105,
+      "removed_T3_miles_not_0.1_to_50": 29493,
+      "removed_T4_mph_not_1_to_60": 1368,
+      "kept_rows": 21247822,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-04.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 4,
+      "raw_rows": 19733038,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2157,
+      "removed_T3_miles_not_0.1_to_50": 29091,
+      "removed_T4_mph_not_1_to_60": 1109,
+      "kept_rows": 19700681,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-05.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 5,
+      "raw_rows": 20704538,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2745,
+      "removed_T3_miles_not_0.1_to_50": 32040,
+      "removed_T4_mph_not_1_to_60": 1179,
+      "kept_rows": 20668574,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-06.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 6,
+      "raw_rows": 20123226,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2595,
+      "removed_T3_miles_not_0.1_to_50": 33196,
+      "removed_T4_mph_not_1_to_60": 1075,
+      "kept_rows": 20086360,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-07.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 7,
+      "raw_rows": 19182934,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2509,
+      "removed_T3_miles_not_0.1_to_50": 32075,
+      "removed_T4_mph_not_1_to_60": 830,
+      "kept_rows": 19147520,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2024-08.parquet": {
+      "service": "fhvhv",
+      "year": 2024,
+      "month": 8,
+      "raw_rows": 19128392,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2518,
+      "removed_T3_miles_not_0.1_to_50": 32788,
+      "removed_T4_mph_not_1_to_60": 820,
+      "kept_rows": 19092266,
+      "has_cbd_fee_column": false,
+      "raw_columns": 24
+    },
+    "fhvhv_tripdata_2025-01.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 1,
+      "raw_rows": 20405666,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 1846,
+      "removed_T3_miles_not_0.1_to_50": 29288,
+      "removed_T4_mph_not_1_to_60": 699,
+      "kept_rows": 20373833,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-02.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 2,
+      "raw_rows": 19339461,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 1729,
+      "removed_T3_miles_not_0.1_to_50": 27667,
+      "removed_T4_mph_not_1_to_60": 653,
+      "kept_rows": 19309412,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-03.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 3,
+      "raw_rows": 20536879,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2019,
+      "removed_T3_miles_not_0.1_to_50": 31730,
+      "removed_T4_mph_not_1_to_60": 1025,
+      "kept_rows": 20502105,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-04.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 4,
+      "raw_rows": 19753983,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2188,
+      "removed_T3_miles_not_0.1_to_50": 30905,
+      "removed_T4_mph_not_1_to_60": 872,
+      "kept_rows": 19720018,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-05.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 5,
+      "raw_rows": 21091193,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 3749,
+      "removed_T3_miles_not_0.1_to_50": 37112,
+      "removed_T4_mph_not_1_to_60": 1126,
+      "kept_rows": 21049206,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-06.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 6,
+      "raw_rows": 19868009,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 3209,
+      "removed_T3_miles_not_0.1_to_50": 35986,
+      "removed_T4_mph_not_1_to_60": 1083,
+      "kept_rows": 19827731,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-07.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 7,
+      "raw_rows": 19653012,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 3098,
+      "removed_T3_miles_not_0.1_to_50": 35492,
+      "removed_T4_mph_not_1_to_60": 880,
+      "kept_rows": 19613542,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "fhvhv_tripdata_2025-08.parquet": {
+      "service": "fhvhv",
+      "year": 2025,
+      "month": 8,
+      "raw_rows": 19271461,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 2736,
+      "removed_T3_miles_not_0.1_to_50": 35225,
+      "removed_T4_mph_not_1_to_60": 723,
+      "kept_rows": 19232777,
+      "has_cbd_fee_column": true,
+      "raw_columns": 25
+    },
+    "yellow_tripdata_2023-01.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 1,
+      "raw_rows": 3066766,
+      "removed_T1_pickup_outside_file_month": 48,
+      "removed_T2_duration_not_1_to_180_min": 36372,
+      "removed_T3_miles_not_0.1_to_50": 25494,
+      "removed_T4_mph_not_1_to_60": 1022,
+      "kept_rows": 3003830,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-02.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 2,
+      "raw_rows": 2913955,
+      "removed_T1_pickup_outside_file_month": 55,
+      "removed_T2_duration_not_1_to_180_min": 34702,
+      "removed_T3_miles_not_0.1_to_50": 22403,
+      "removed_T4_mph_not_1_to_60": 818,
+      "kept_rows": 2855977,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-03.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 3,
+      "raw_rows": 3403766,
+      "removed_T1_pickup_outside_file_month": 189,
+      "removed_T2_duration_not_1_to_180_min": 41894,
+      "removed_T3_miles_not_0.1_to_50": 26581,
+      "removed_T4_mph_not_1_to_60": 1277,
+      "kept_rows": 3333825,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-04.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 4,
+      "raw_rows": 3288250,
+      "removed_T1_pickup_outside_file_month": 95,
+      "removed_T2_duration_not_1_to_180_min": 39977,
+      "removed_T3_miles_not_0.1_to_50": 19596,
+      "removed_T4_mph_not_1_to_60": 1144,
+      "kept_rows": 3227438,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-05.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 5,
+      "raw_rows": 3513649,
+      "removed_T1_pickup_outside_file_month": 50,
+      "removed_T2_duration_not_1_to_180_min": 42939,
+      "removed_T3_miles_not_0.1_to_50": 24049,
+      "removed_T4_mph_not_1_to_60": 1459,
+      "kept_rows": 3445152,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-06.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 6,
+      "raw_rows": 3307234,
+      "removed_T1_pickup_outside_file_month": 41,
+      "removed_T2_duration_not_1_to_180_min": 40687,
+      "removed_T3_miles_not_0.1_to_50": 25382,
+      "removed_T4_mph_not_1_to_60": 1481,
+      "kept_rows": 3239643,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-07.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 7,
+      "raw_rows": 2907108,
+      "removed_T1_pickup_outside_file_month": 59,
+      "removed_T2_duration_not_1_to_180_min": 38097,
+      "removed_T3_miles_not_0.1_to_50": 28982,
+      "removed_T4_mph_not_1_to_60": 1144,
+      "kept_rows": 2838826,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-08.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 8,
+      "raw_rows": 2824209,
+      "removed_T1_pickup_outside_file_month": 34,
+      "removed_T2_duration_not_1_to_180_min": 36495,
+      "removed_T3_miles_not_0.1_to_50": 37129,
+      "removed_T4_mph_not_1_to_60": 1110,
+      "kept_rows": 2749441,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-09.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 9,
+      "raw_rows": 2846722,
+      "removed_T1_pickup_outside_file_month": 32,
+      "removed_T2_duration_not_1_to_180_min": 35891,
+      "removed_T3_miles_not_0.1_to_50": 79533,
+      "removed_T4_mph_not_1_to_60": 2356,
+      "kept_rows": 2728910,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-10.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 10,
+      "raw_rows": 3522285,
+      "removed_T1_pickup_outside_file_month": 53,
+      "removed_T2_duration_not_1_to_180_min": 43572,
+      "removed_T3_miles_not_0.1_to_50": 98391,
+      "removed_T4_mph_not_1_to_60": 2733,
+      "kept_rows": 3377536,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-11.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 11,
+      "raw_rows": 3339715,
+      "removed_T1_pickup_outside_file_month": 31,
+      "removed_T2_duration_not_1_to_180_min": 41880,
+      "removed_T3_miles_not_0.1_to_50": 81053,
+      "removed_T4_mph_not_1_to_60": 2954,
+      "kept_rows": 3213797,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2023-12.parquet": {
+      "service": "yellow",
+      "year": 2023,
+      "month": 12,
+      "raw_rows": 3376567,
+      "removed_T1_pickup_outside_file_month": 43,
+      "removed_T2_duration_not_1_to_180_min": 43393,
+      "removed_T3_miles_not_0.1_to_50": 49775,
+      "removed_T4_mph_not_1_to_60": 3223,
+      "kept_rows": 3280133,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-01.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 1,
+      "raw_rows": 2964624,
+      "removed_T1_pickup_outside_file_month": 18,
+      "removed_T2_duration_not_1_to_180_min": 37104,
+      "removed_T3_miles_not_0.1_to_50": 38938,
+      "removed_T4_mph_not_1_to_60": 1039,
+      "kept_rows": 2887525,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-02.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 2,
+      "raw_rows": 3007526,
+      "removed_T1_pickup_outside_file_month": 15,
+      "removed_T2_duration_not_1_to_180_min": 35691,
+      "removed_T3_miles_not_0.1_to_50": 47840,
+      "removed_T4_mph_not_1_to_60": 1054,
+      "kept_rows": 2922926,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-03.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 3,
+      "raw_rows": 3582628,
+      "removed_T1_pickup_outside_file_month": 23,
+      "removed_T2_duration_not_1_to_180_min": 42830,
+      "removed_T3_miles_not_0.1_to_50": 63511,
+      "removed_T4_mph_not_1_to_60": 1594,
+      "kept_rows": 3474670,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-04.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 4,
+      "raw_rows": 3514289,
+      "removed_T1_pickup_outside_file_month": 9,
+      "removed_T2_duration_not_1_to_180_min": 42494,
+      "removed_T3_miles_not_0.1_to_50": 22210,
+      "removed_T4_mph_not_1_to_60": 1494,
+      "kept_rows": 3448082,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-05.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 5,
+      "raw_rows": 3723833,
+      "removed_T1_pickup_outside_file_month": 33,
+      "removed_T2_duration_not_1_to_180_min": 45771,
+      "removed_T3_miles_not_0.1_to_50": 24593,
+      "removed_T4_mph_not_1_to_60": 1800,
+      "kept_rows": 3651636,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-06.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 6,
+      "raw_rows": 3539193,
+      "removed_T1_pickup_outside_file_month": 51,
+      "removed_T2_duration_not_1_to_180_min": 44573,
+      "removed_T3_miles_not_0.1_to_50": 29419,
+      "removed_T4_mph_not_1_to_60": 1939,
+      "kept_rows": 3463211,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-07.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 7,
+      "raw_rows": 3076903,
+      "removed_T1_pickup_outside_file_month": 47,
+      "removed_T2_duration_not_1_to_180_min": 43419,
+      "removed_T3_miles_not_0.1_to_50": 24233,
+      "removed_T4_mph_not_1_to_60": 1583,
+      "kept_rows": 3007621,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-08.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 8,
+      "raw_rows": 2979183,
+      "removed_T1_pickup_outside_file_month": 51,
+      "removed_T2_duration_not_1_to_180_min": 44124,
+      "removed_T3_miles_not_0.1_to_50": 34211,
+      "removed_T4_mph_not_1_to_60": 1790,
+      "kept_rows": 2899007,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-09.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 9,
+      "raw_rows": 3633030,
+      "removed_T1_pickup_outside_file_month": 49,
+      "removed_T2_duration_not_1_to_180_min": 47212,
+      "removed_T3_miles_not_0.1_to_50": 62171,
+      "removed_T4_mph_not_1_to_60": 3505,
+      "kept_rows": 3520093,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-10.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 10,
+      "raw_rows": 3833771,
+      "removed_T1_pickup_outside_file_month": 40,
+      "removed_T2_duration_not_1_to_180_min": 47836,
+      "removed_T3_miles_not_0.1_to_50": 60987,
+      "removed_T4_mph_not_1_to_60": 2804,
+      "kept_rows": 3722104,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-11.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 11,
+      "raw_rows": 3646369,
+      "removed_T1_pickup_outside_file_month": 50,
+      "removed_T2_duration_not_1_to_180_min": 46168,
+      "removed_T3_miles_not_0.1_to_50": 48695,
+      "removed_T4_mph_not_1_to_60": 2647,
+      "kept_rows": 3548809,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2024-12.parquet": {
+      "service": "yellow",
+      "year": 2024,
+      "month": 12,
+      "raw_rows": 3668371,
+      "removed_T1_pickup_outside_file_month": 34,
+      "removed_T2_duration_not_1_to_180_min": 49664,
+      "removed_T3_miles_not_0.1_to_50": 53856,
+      "removed_T4_mph_not_1_to_60": 6110,
+      "kept_rows": 3558707,
+      "has_cbd_fee_column": false,
+      "raw_columns": 19
+    },
+    "yellow_tripdata_2025-01.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 1,
+      "raw_rows": 3475226,
+      "removed_T1_pickup_outside_file_month": 22,
+      "removed_T2_duration_not_1_to_180_min": 41488,
+      "removed_T3_miles_not_0.1_to_50": 78098,
+      "removed_T4_mph_not_1_to_60": 1585,
+      "kept_rows": 3354033,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-02.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 2,
+      "raw_rows": 3577543,
+      "removed_T1_pickup_outside_file_month": 31,
+      "removed_T2_duration_not_1_to_180_min": 41542,
+      "removed_T3_miles_not_0.1_to_50": 92653,
+      "removed_T4_mph_not_1_to_60": 2197,
+      "kept_rows": 3441120,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-03.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 3,
+      "raw_rows": 4145257,
+      "removed_T1_pickup_outside_file_month": 33,
+      "removed_T2_duration_not_1_to_180_min": 67070,
+      "removed_T3_miles_not_0.1_to_50": 92976,
+      "removed_T4_mph_not_1_to_60": 2461,
+      "kept_rows": 3982717,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-04.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 4,
+      "raw_rows": 3970553,
+      "removed_T1_pickup_outside_file_month": 7,
+      "removed_T2_duration_not_1_to_180_min": 80467,
+      "removed_T3_miles_not_0.1_to_50": 76572,
+      "removed_T4_mph_not_1_to_60": 2222,
+      "kept_rows": 3811285,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-05.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 5,
+      "raw_rows": 4591845,
+      "removed_T1_pickup_outside_file_month": 24,
+      "removed_T2_duration_not_1_to_180_min": 115527,
+      "removed_T3_miles_not_0.1_to_50": 133587,
+      "removed_T4_mph_not_1_to_60": 3635,
+      "kept_rows": 4339072,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-06.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 6,
+      "raw_rows": 4322960,
+      "removed_T1_pickup_outside_file_month": 20,
+      "removed_T2_duration_not_1_to_180_min": 118060,
+      "removed_T3_miles_not_0.1_to_50": 127570,
+      "removed_T4_mph_not_1_to_60": 3693,
+      "kept_rows": 4073617,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-07.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 7,
+      "raw_rows": 3898963,
+      "removed_T1_pickup_outside_file_month": 7,
+      "removed_T2_duration_not_1_to_180_min": 103488,
+      "removed_T3_miles_not_0.1_to_50": 114101,
+      "removed_T4_mph_not_1_to_60": 2988,
+      "kept_rows": 3678379,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-08.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 8,
+      "raw_rows": 3574091,
+      "removed_T1_pickup_outside_file_month": 17,
+      "removed_T2_duration_not_1_to_180_min": 96257,
+      "removed_T3_miles_not_0.1_to_50": 90086,
+      "removed_T4_mph_not_1_to_60": 2386,
+      "kept_rows": 3385345,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-09.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 9,
+      "raw_rows": 4251015,
+      "removed_T1_pickup_outside_file_month": 7,
+      "removed_T2_duration_not_1_to_180_min": 109501,
+      "removed_T3_miles_not_0.1_to_50": 113423,
+      "removed_T4_mph_not_1_to_60": 5348,
+      "kept_rows": 4022736,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-10.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 10,
+      "raw_rows": 4428699,
+      "removed_T1_pickup_outside_file_month": 13,
+      "removed_T2_duration_not_1_to_180_min": 120287,
+      "removed_T3_miles_not_0.1_to_50": 113333,
+      "removed_T4_mph_not_1_to_60": 4607,
+      "kept_rows": 4190459,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-11.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 11,
+      "raw_rows": 4181444,
+      "removed_T1_pickup_outside_file_month": 24,
+      "removed_T2_duration_not_1_to_180_min": 108711,
+      "removed_T3_miles_not_0.1_to_50": 97516,
+      "removed_T4_mph_not_1_to_60": 4250,
+      "kept_rows": 3970943,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2025-12.parquet": {
+      "service": "yellow",
+      "year": 2025,
+      "month": 12,
+      "raw_rows": 4305006,
+      "removed_T1_pickup_outside_file_month": 9,
+      "removed_T2_duration_not_1_to_180_min": 107294,
+      "removed_T3_miles_not_0.1_to_50": 146894,
+      "removed_T4_mph_not_1_to_60": 7583,
+      "kept_rows": 4043226,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2026-01.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 1,
+      "raw_rows": 3724889,
+      "removed_T1_pickup_outside_file_month": 7,
+      "removed_T2_duration_not_1_to_180_min": 85500,
+      "removed_T3_miles_not_0.1_to_50": 122504,
+      "removed_T4_mph_not_1_to_60": 3948,
+      "kept_rows": 3512930,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2026-02.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 2,
+      "raw_rows": 3399866,
+      "removed_T1_pickup_outside_file_month": 16,
+      "removed_T2_duration_not_1_to_180_min": 75132,
+      "removed_T3_miles_not_0.1_to_50": 125412,
+      "removed_T4_mph_not_1_to_60": 3474,
+      "kept_rows": 3195832,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2026-03.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 3,
+      "raw_rows": 3952451,
+      "removed_T1_pickup_outside_file_month": 19,
+      "removed_T2_duration_not_1_to_180_min": 90369,
+      "removed_T3_miles_not_0.1_to_50": 114570,
+      "removed_T4_mph_not_1_to_60": 3622,
+      "kept_rows": 3743871,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2026-04.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 4,
+      "raw_rows": 3831240,
+      "removed_T1_pickup_outside_file_month": 12,
+      "removed_T2_duration_not_1_to_180_min": 89425,
+      "removed_T3_miles_not_0.1_to_50": 81605,
+      "removed_T4_mph_not_1_to_60": 3320,
+      "kept_rows": 3656878,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2026-05.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 5,
+      "raw_rows": 4090836,
+      "removed_T1_pickup_outside_file_month": 14,
+      "removed_T2_duration_not_1_to_180_min": 94783,
+      "removed_T3_miles_not_0.1_to_50": 103019,
+      "removed_T4_mph_not_1_to_60": 4407,
+      "kept_rows": 3888613,
+      "has_cbd_fee_column": true,
+      "raw_columns": 20
+    },
+    "yellow_tripdata_2026-06.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 6,
+      "raw_rows": 3837248,
+      "removed_T1_pickup_outside_file_month": 17,
+      "removed_T2_duration_not_1_to_180_min": 92733,
+      "removed_T3_miles_not_0.1_to_50": 121671,
+      "removed_T4_mph_not_1_to_60": 4592,
+      "kept_rows": 3618235,
+      "has_cbd_fee_column": true,
+      "raw_columns": 21
+    },
+    "yellow_tripdata_2026-07.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 7,
+      "raw_rows": 3530109,
+      "removed_T1_pickup_outside_file_month": 46,
+      "removed_T2_duration_not_1_to_180_min": 82744,
+      "removed_T3_miles_not_0.1_to_50": 121435,
+      "removed_T4_mph_not_1_to_60": 4306,
+      "kept_rows": 3321578,
+      "has_cbd_fee_column": true,
+      "raw_columns": 21
+    },
+    "yellow_tripdata_2026-08.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 8,
+      "raw_rows": 3336716,
+      "removed_T1_pickup_outside_file_month": 15,
+      "removed_T2_duration_not_1_to_180_min": 80593,
+      "removed_T3_miles_not_0.1_to_50": 108650,
+      "removed_T4_mph_not_1_to_60": 3487,
+      "kept_rows": 3143971,
+      "has_cbd_fee_column": true,
+      "raw_columns": 21
+    },
+    "yellow_tripdata_2026-09.parquet": {
+      "service": "yellow",
+      "year": 2026,
+      "month": 9,
+      "raw_rows": 3876044,
+      "removed_T1_pickup_outside_file_month": 22,
+      "removed_T2_duration_not_1_to_180_min": 85150,
+      "removed_T3_miles_not_0.1_to_50": 145199,
+      "removed_T4_mph_not_1_to_60": 6113,
+      "kept_rows": 3639560,
+      "has_cbd_fee_column": true,
+      "raw_columns": 21
+    }
+  },
+  "tables": {
+    "trips_yellow": {
+      "files": 45,
+      "raw_rows": 161781947,
+      "kept_rows": 155413299,
+      "removed_T1_pickup_outside_file_month": 1532,
+      "removed_T2_duration_not_1_to_180_min": 2888906,
+      "removed_T3_miles_not_0.1_to_50": 3349906,
+      "removed_T4_mph_not_1_to_60": 128304,
+      "first_date": "2023-01-01",
+      "last_date": "2026-09-30"
+    },
+    "trips_fhvhv": {
+      "files": 16,
+      "raw_rows": 319095658,
+      "kept_rows": 318535511,
+      "removed_T1_pickup_outside_file_month": 0,
+      "removed_T2_duration_not_1_to_180_min": 39877,
+      "removed_T3_miles_not_0.1_to_50": 504922,
+      "removed_T4_mph_not_1_to_60": 15348,
+      "first_date": "2024-01-01",
+      "last_date": "2025-08-31"
+    },
+    "trips": {
+      "rows": 473948810,
+      "raw_rows": 480877605
+    },
+    "zone_hour": {
+      "rows": 7147749,
+      "trips": 473948810,
+      "first_date": "2023-01-01",
+      "last_date": "2026-09-30"
+    },
+    "zones": {
+      "rows": 265,
+      "with_shape": 263,
+      "zone_id_taken_from": "OBJECTID",
+      "shapefile_names_matching_lookup_by_OBJECTID": 263,
+      "shapefile_names_matching_lookup_by_LocationID": 263,
+      "shapefile_LocationID_values_repeated": []
+    }
+  },
+  "seconds": {
+    "download": 705.4,
+    "trips": 170.7,
+    "zone_hour": 31.7,
+    "zones": 2.6,
+    "total": 910.5
+  },
+  "raw_bytes": 10490972961,
+  "clean_taxi_bytes": 7360342362,
+  "taxi_raw_bytes": 10493656831,
+  "finished": "2026-11-11T14:47:47"
+}

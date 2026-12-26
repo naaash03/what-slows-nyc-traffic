@@ -1,0 +1,16 @@
+variable dropped,R-squared without it,R-squared lost
+tripsK,0.4969,0.3077
+y2025,0.7846,0.02
+sunsetHr,0.791,0.0136
+weekend,0.7947,0.0098
+snow,0.7991,0.0054
+tmax,0.8003,0.0043
+prcp,0.8003,0.0043
+summer,0.8005,0.004
+snwd,0.8007,0.0038
+holiday,0.8009,0.0037
+y2026,0.8013,0.0032
+y2024,0.8029,0.0017
+awnd,0.8035,0.0011
+schoolDay,0.804,0.0006
+floodEvents,0.8045,0.0

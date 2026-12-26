@@ -1,0 +1,4 @@
+,coef (min/mile),95% CI low,95% CI high,p (Newey-West)
+unWeek,0.497,0.333,0.661,0.0
+preThanksgiving,0.581,0.418,0.744,0.0
+holidayShopping,0.337,0.175,0.499,0.0

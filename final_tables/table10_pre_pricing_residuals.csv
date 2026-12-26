@@ -1,0 +1,4 @@
+,mean residual (min/mile),95% CI low,95% CI high,days
+"Placebo: fit 2023, predict 2024 (no pricing)",0.068,-0.002,0.138,362.0
+"Pricing: fit 2023-2024, predict 2025",-0.419,-0.463,-0.374,360.0
+"Pricing: fit 2023-2024, predict Jan-Sep 2026",-0.03,-0.185,0.124,269.0
